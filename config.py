@@ -1,1 +1,1 @@
-TOKEN="8540017064:AAHOfnmu7IC-iT6uf4rxiasqkFzxwOF-6lU"
+TOKEN=""
